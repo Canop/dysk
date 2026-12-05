@@ -20,7 +20,7 @@ The best place to chat about dysk, to talk about features or bugs, is the Miaou 
 
 We use [GitHub's issue manager](https://github.com/Canop/dysk/issues).
 
-Before posting a new issue, check your problem hasn't already been raised and in case of doubt please come first discuss it on the chat.
+Before posting a new issue, check your problem hasn't already been raised and in case of doubt please come and discuss it on the chat first.
 
 # Contribute
 
@@ -28,7 +28,7 @@ If you think you might help, as a tester or coder, you're welcome, but please re
 
 # Licence
 
-**dysk** is licenced under the [MIT](https://raw.githubusercontent.com/Canop/dysk/master/LICENSE). Enjoy freely.
+**dysk** is licensed under the [MIT](https://raw.githubusercontent.com/Canop/dysk/master/LICENSE). Enjoy freely.
 
 # API
 

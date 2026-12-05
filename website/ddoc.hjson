@@ -4,8 +4,9 @@
 title: "dysk"
 description: "give information on mounted filesystems"
 favicon: img/favicon.ico
+ddoc-version: "0.19.0" // minimal version of ddoc
 
-pages: {
+site-map: {
     Overview: index.md
     Install: install.md
     Table: table.md
@@ -23,7 +24,7 @@ body: {
                 alt: dystroy.org homepage
             }
             ddoc-link.home-link: {
-                img: img/dysk-homard-logo.svg
+                // img: img/dysk-homard-logo.svg
                 label: dysk
                 href: /index.md
                 alt: dysk homepage
@@ -62,5 +63,19 @@ body: {
             }
         }
         ddoc-main: {}
+        nav.prev-next: { // shown on mobile only
+            ddoc-link.previous-page-link: {
+                inline: img/ddoc-left-arrow.svg
+                href: --previous
+                alt: Previous Page
+                label: --previous-page-title
+            }
+            ddoc-link.next-page-link: {
+                label: --next-page-title
+                inline: img/ddoc-right-arrow.svg
+                href: --next
+                alt: Next Page
+            }
+        }
     }
 }

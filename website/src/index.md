@@ -12,7 +12,7 @@ Usage is shown in a graphical way.
 
 Besides traditional columns, the `disk` column helps you identify your "disk" (or the mapping standing between your filesystem and the physical device) :
 
-* `remov` : a removable device (such as an USB key)
+* `remov` : a removable device (such as a USB key)
 * `HDD` : a rotational disk
 * `SSD` : a solid state storage device
 * `RAM` : an in-memory device (such as zram)
@@ -20,7 +20,7 @@ Besides traditional columns, the `disk` column helps you identify your "disk" (o
 * `crypt` : a crypted disk
 * `imag` : a disk image (only listed with `-a`)
 
-By default, only the "normal" devices, the ones you're usually interested about, are shown, but you can see the other ones with the `-a` option.
+By default, only the "normal" devices, the ones you're usually interested in, are shown, but you can see the other ones with the `-a` option.
 
 All sizes are normally based on the current SI recommendations (1M is one million bytes) but can be changed with `--units binary` (then 1Mi is 1,048,576 bytes), or `--units bytes` for exact byte counts.
 
